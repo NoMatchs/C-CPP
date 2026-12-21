@@ -140,6 +140,31 @@ void Print(LStack &S)
     cout << "NULL" << endl;
 }
 
+void BracetCheck(char str[],int length)
+{
+    LStack S;
+    Init(S);
+
+    for(int i = 0; i < length;i++)
+    {
+        if(str[i] == '(' || str[i] == '[' || str[i] == '{')
+        {
+            Push(S,str[i]);
+        }
+        else
+        {
+            if(EmptyIsStack(S))
+            {
+                return ;
+            }
+            char top;
+            Pop(S);
+            
+        }
+    }
+
+}
+
 int main()
 {
     LStack S;
